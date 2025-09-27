@@ -1,0 +1,10 @@
+# Caches de python
+__pycache__/
+
+# Entornoos virtuales
+entorno/
+venv/
+env/
+
+# data
+data/

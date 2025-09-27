@@ -1,0 +1,1 @@
+Crea la carpeta data/ en local y luego descarga los archivos necesarios. Las predicciones del ranfor no se dejan subir porque pesan 2G. Entonces lo debes ejecutar en tu pc y mantener allí.
